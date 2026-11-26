@@ -1,5 +1,5 @@
 
-library(aquatools)
+library(ecotools)
 library(DBI)
 library(dplyr)
 library(DT)

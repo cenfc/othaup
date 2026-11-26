@@ -1,5 +1,4 @@
-library(aquatools)
-library(afd39)
+library(ecotools)
 library(dplyr)
 library(glue)
 library(gt)
@@ -10,7 +9,7 @@ library(stringr)
 library(tibble)
 
 #### Éléments à afficher ####
-url_mail_perso <- a("Jean-Baptiste Fagot", href="mailto:jean-baptiste.fagot@peche-jura.com")
+url_mail_perso <- a("Jean-Baptiste Fagot", href="mailto:jean.baptiste.fagot@cen-franchecomte.org")
 url_licence <- a("GNU GPL v3", href="https://choosealicense.com/licenses/gpl-3.0/")
 
 # Define UI for application that draws a histogram
@@ -94,7 +93,7 @@ ui <- dashboardPage(
     fluidRow(
       column(
         width = 12,
-        h5(tagList("Version 0.1.0 de l'application, déployée le 21/02/2025 par ", url_mail_perso, "sous licence ", url_licence))
+        h5(tagList("Version 0.1.1 de l'application, déployée le 26/11/2026 par ", url_mail_perso, "sous licence ", url_licence))
 
       ) # Fermeture de column
     ) # Fermeture de fluidRow

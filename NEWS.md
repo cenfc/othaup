@@ -1,3 +1,10 @@
+# NEWS - othaup
+
+### 0.1.1 - 2026-11-26
+- Fork depuis [https://github.com/jbfagotfede39/othaup](https://github.com/jbfagotfede39/othaup)
+- Remplacement de la dépendance `aquatools` par `ecotools`
+- Nouvelles coordonnées de contact
+
 ### 0.1.0 - 2025-02-21
 - Preuve de concept fonctionnelle
 - Ajout de deux infobox d'exemple (close #16)
